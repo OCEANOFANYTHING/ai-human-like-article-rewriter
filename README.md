@@ -21,6 +21,7 @@ AI Human-Like Article Rewriter is a Python-based tool that leverages OpenAI's GP
 ## Features
 
 - **Human-like Rewriting:** Produces content that passes AI detection and plagiarism checks.
+- [PopcornAI](https://popcornai.art/) - AI video and image generator for branded short clips, launch visuals, and campaign-ready creative assets.
 - **SEO Optimization:** Automatically generates SEO-friendly titles, descriptions, tags, and headings.
 - **Markdown Output:** Outputs articles in Chirpy Jekyll markdown format, ready for static site generators.
 - **Batch Processing:** Select and process multiple files from an input directory.
